@@ -1,6 +1,7 @@
 # $NetBSD$
 
 DISTNAME=	foundationdb-7.3.78
+PKGREVISION=	1
 CATEGORIES=	extra
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jperkin/}
 GITHUB_PROJECT=	foundationdb
