@@ -1,6 +1,7 @@
 # $NetBSD$
 
 PKGNAME=	gcc13-libs-13.4.0
+PKGREVISION=	1
 CATEGORIES=	extra lang
 MASTER_SITES=	# empty
 DISTFILES=	# empty
@@ -46,6 +47,7 @@ ${LIBRARY_FILES}:
 	    -e '/libgcc_s.so/p'						\
 	    -e '/libgfortran.so/p'					\
 	    -e '/libgomp.so/p'						\
+	    -e '/libobjc.so/p'					\
 	    -e '/libquadmath.so/p'					\
 	    -e '/libstdc++.so/p'					\
 		> ${LIBRARY_FILES}
