@@ -10,6 +10,9 @@ gcc13/${MACHINE_GNU_PLATFORM}/lib/amd64/libgfortran.so.5.0.0
 gcc13/${MACHINE_GNU_PLATFORM}/lib/amd64/libgomp.so
 gcc13/${MACHINE_GNU_PLATFORM}/lib/amd64/libgomp.so.1
 gcc13/${MACHINE_GNU_PLATFORM}/lib/amd64/libgomp.so.1.0.0
+gcc13/${MACHINE_GNU_PLATFORM}/lib/amd64/libobjc.so
+gcc13/${MACHINE_GNU_PLATFORM}/lib/amd64/libobjc.so.4
+gcc13/${MACHINE_GNU_PLATFORM}/lib/amd64/libobjc.so.4.0.0
 gcc13/${MACHINE_GNU_PLATFORM}/lib/amd64/libquadmath.so
 gcc13/${MACHINE_GNU_PLATFORM}/lib/amd64/libquadmath.so.0
 gcc13/${MACHINE_GNU_PLATFORM}/lib/amd64/libquadmath.so.0.0.0
